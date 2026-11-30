@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Voor Lina ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-shell">
+    <canvas id="gameCanvas" width="1280" height="720" tabindex="0"></canvas>
+
+    <!-- Mysterieus, spoilervrij startscherm (de geanimeerde sterrennacht met Lina & haar paard tekent live op het canvas erachter!) -->
+    <div id="title-screen" class="overlay">
+      <div class="mystery-card">
+        <div class="sint-seal">✨ SPECIAAL VOOR LINA ✨</div>
+        <h1 class="mystery-title">Een Geheime<br><span>Surprise...</span></h1>
+        <p class="mystery-sub">Wat zou Sint hierin verstopt hebben?</p>
+
+        <div class="action-buttons">
+          <button id="btn-start" class="btn-mystery" tabindex="-1">
+            <span class="xbox-a">A</span> OPEN JE SURPRISE
+          </button>
+          <button id="btn-fullscreen" class="btn-glass" tabindex="-1" title="Zet op volledig scherm">
+            ⛶ Volledig scherm
+          </button>
+        </div>
+
+        <div id="pad-status" class="pad-status">
+          Pak je controller en druk op <strong>A</strong> om te beginnen
+        </div>
+      </div>
+    </div>
+
+    <button id="hud-fs" class="hud-fs hidden" title="Volledig scherm (F)">⛶</button>
+  </div>
+
+  <script src="js/engine.js"></script>
+  <script src="js/phase1_horse.js"></script>
+  <script src="js/phase2_tetris.js"></script>
+  <script src="js/phase3_mario.js"></script>
+  <script src="js/phase4_pvz.js"></script>
+  <script src="js/phase5_boss.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
